@@ -1,6 +1,6 @@
 import os
 
-LINE = "Fixed: Sleep now begins within 20 minutes of lying down; removed the 3 a.m. replay of every embarrassing moment since 2009."
+LINE = "Fixed: Sleep now starts within 20 minutes of lying down; the 3 a.m. replay of every embarrassing moment since 2009 has been discontinued."
 
 
 def main():
